@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Filo del Patio, barbería de barrio en Santo Domingo. Conoce nuestros cortes, servicios de barba, precios y horarios.">
+    <title>Filo del Patio | Barbería en Santo Domingo</title>
+    <link rel="stylesheet" href="bootstrap/bootstrap.min.css">
+    <link rel="stylesheet" href="css/estilos.css">
+    <script src="bootstrap/bootstrap.bundle.min.js" defer></script>
+</head>
+<body>
+    <a class="salto visually-hidden-focusable position-absolute" href="#contenido">Saltar al contenido</a>
+    <header class="cabecera">
+        <nav class="navegacion navbar navbar-expand-md" aria-label="Navegación principal">
+            <div class="container">
+                <a class="marca" href="index.html"><span class="marca-sello" aria-hidden="true">F</span> Filo del Patio</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Mostrar u ocultar menú">Menú</button>
+                <div class="collapse navbar-collapse" id="menu">
+                    <ul class="navbar-nav ms-auto pt-2 pt-md-0">
+                        <li class="nav-item"><a class="nav-link" href="index.html" aria-current="page">Inicio</a></li>
+                        <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+                        <li class="nav-item"><a class="nav-link" href="catalogo.html">Servicios</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main id="contenido">
+        <section class="portada py-4 py-md-5" aria-labelledby="titulo-inicio">
+            <div class="container">
+                <div class="row g-4 align-items-center">
+                    <div class="col-12 col-md-6 portada-texto">
+                        <p class="etiqueta mb-2">Barbería en Santo Domingo</p>
+                        <h1 class="mb-3" id="titulo-inicio">El corte que te queda.</h1>
+                        <p class="intro mb-4">Cortes clásicos, degradados y cuidado de barba en una barbería de barrio en la Zona Colonial.</p>
+                        <div class="d-flex flex-wrap gap-3 align-items-center">
+                            <a class="boton" href="catalogo.html">Ver servicios y precios</a>
+                            <a class="enlace" href="contacto.html">Ubicación y horario</a>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6">
+                        <img class="portada-imagen d-block" src="img/interior.webp" alt="Sillones de cuero y espejos en el interior de la barbería" width="960" height="640" fetchpriority="high">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="container py-5" aria-labelledby="destacados">
+            <div class="d-flex flex-wrap justify-content-between align-items-end gap-2 mb-4">
+                <h2 class="mb-0" id="destacados">Servicios destacados</h2>
+                <a class="enlace" href="catalogo.html">Ver los seis servicios</a>
+            </div>
+            <div class="row g-4">
+                <div class="col-12 col-md-4">
+                    <article class="card tarjeta">
+                        <img src="img/clasico.webp" alt="Corte clásico con raya lateral y laterales cortos" width="720" height="480" loading="lazy">
+                        <div class="card-body">
+                            <h3>Corte clásico</h3>
+                            <p>Corte a tijera y máquina, con peinado al gusto.</p>
+                            <p class="precio mb-0">RD$ 500</p>
+                        </div>
+                    </article>
+                </div>
+                <div class="col-12 col-md-4">
+                    <article class="card tarjeta">
+                        <img src="img/degradado.webp" alt="Barbero afinando con máquina un degradado en la nuca" width="720" height="480" loading="lazy">
+                        <div class="card-body">
+                            <h3>Degradado</h3>
+                            <p>Transición gradual en los laterales y contornos definidos.</p>
+                            <p class="precio mb-0">RD$ 650</p>
+                        </div>
+                    </article>
+                </div>
+                <div class="col-12 col-md-4">
+                    <article class="card tarjeta">
+                        <img src="img/barba.webp" alt="Perfil de una barba corta recortada y delineada" width="720" height="480" loading="lazy">
+                        <div class="card-body">
+                            <h3>Perfilado de barba</h3>
+                            <p>Recorte y definición de mejillas y cuello.</p>
+                            <p class="precio mb-0">RD$ 350</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="pie">
+        <div class="container d-flex flex-wrap justify-content-between gap-3">
+            <div>
+                <p class="fw-bold mb-1">Filo del Patio</p>
+                <p class="mb-0">Barbería ficticia · Proyecto académico TMM-201</p>
+            </div>
+            <a href="contacto.html">Ubicación y contacto</a>
+        </div>
+    </footer>
+</body>
+</html>

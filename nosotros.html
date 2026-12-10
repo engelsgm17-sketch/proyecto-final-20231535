@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Conoce la propuesta de Filo del Patio Barbería, la duración de sus servicios y sus precios en pesos dominicanos.">
+    <title>Nosotros | Filo del Patio</title>
+    <link rel="stylesheet" href="bootstrap/bootstrap.min.css">
+    <link rel="stylesheet" href="css/estilos.css">
+    <script src="bootstrap/bootstrap.bundle.min.js" defer></script>
+</head>
+<body>
+    <a class="salto visually-hidden-focusable position-absolute" href="#contenido">Saltar al contenido</a>
+    <header class="cabecera">
+        <nav class="navegacion navbar navbar-expand-md" aria-label="Navegación principal">
+            <div class="container">
+                <a class="marca" href="index.html"><span class="marca-sello" aria-hidden="true">F</span> Filo del Patio</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Mostrar u ocultar menú">Menú</button>
+                <div class="collapse navbar-collapse" id="menu">
+                    <ul class="navbar-nav ms-auto pt-2 pt-md-0">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+                        <li class="nav-item"><a class="nav-link" href="nosotros.html" aria-current="page">Nosotros</a></li>
+                        <li class="nav-item"><a class="nav-link" href="catalogo.html">Servicios</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main id="contenido">
+        <section class="franja py-5" aria-labelledby="titulo-nosotros">
+            <div class="container">
+                <h1 class="mb-3" id="titulo-nosotros">La barbería.</h1>
+                <p class="intro mb-0">Filo del Patio imagina una barbería de la Zona Colonial donde el corte empieza con una conversación sobre el estilo que quieres llevar.</p>
+            </div>
+        </section>
+
+        <div class="container py-5">
+            <!-- El contenido y el aside se colocan lado a lado desde el breakpoint lg. -->
+            <div class="row g-4 align-items-start">
+                <section class="col-12 col-lg-8" aria-labelledby="proceso">
+                    <h2 id="proceso">Cómo trabajamos</h2>
+                    <article class="mb-4">
+                        <h3>De la idea al acabado</h3>
+                        <ol class="mb-0 ps-4">
+                            <li>Conversamos sobre el corte, el largo y la forma que buscas.</li>
+                            <li>Ajustamos la técnica al tipo de cabello y a tu rutina.</li>
+                            <li>Revisamos el acabado contigo y explicamos cómo mantenerlo.</li>
+                        </ol>
+                    </article>
+                    <h3 id="tarifas">Duración y tarifas</h3>
+                    <div class="table-responsive">
+                        <table class="table table-bordered align-middle tabla-servicios mb-0" aria-labelledby="tarifas">
+                            <caption class="visually-hidden">Duración estimada y precios de los seis servicios de barbería.</caption>
+                            <thead>
+                                <tr><th scope="col">Servicio</th><th scope="col">Duración</th><th scope="col">Precio</th></tr>
+                            </thead>
+                            <tbody>
+                                <tr><th scope="row">Corte clásico</th><td>30 min</td><td>RD$ 500</td></tr>
+                                <tr><th scope="row">Degradado</th><td>40 min</td><td>RD$ 650</td></tr>
+                                <tr><th scope="row">Perfilado de barba</th><td>20 min</td><td>RD$ 350</td></tr>
+                                <tr><th scope="row">Afeitado tradicional</th><td>30 min</td><td>RD$ 450</td></tr>
+                                <tr><th scope="row">Corte y barba</th><td>55 min</td><td>RD$ 800</td></tr>
+                                <tr><th scope="row">Retoque de contornos</th><td>15 min</td><td>RD$ 250</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+                <aside class="col-12 col-lg-4" aria-labelledby="visita">
+                    <div class="ficha bloque-secundario">
+                        <h2 id="visita">Antes de tu visita</h2>
+                        <p>Si tienes un corte en mente, trae una foto para que podamos conversar sobre el largo y el acabado.</p>
+                        <p>Si buscas corte y barba en la misma visita, calcula casi una hora.</p>
+                        <a class="enlace" href="contacto.html">Consultar el horario</a>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </main>
+
+    <footer class="pie">
+        <div class="container d-flex flex-wrap justify-content-between gap-3">
+            <div>
+                <p class="fw-bold mb-1">Filo del Patio</p>
+                <p class="mb-0">Barbería ficticia · Proyecto académico TMM-201</p>
+            </div>
+            <a href="contacto.html">Ubicación y contacto</a>
+        </div>
+    </footer>
+</body>
+</html>
