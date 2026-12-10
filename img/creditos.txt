@@ -1,0 +1,12 @@
+Imágenes de Filo del Patio
+
+Las siete fotografías ilustrativas se generaron con ImageGen para la barbería ficticia, siguiendo una estética editorial cálida de Santo Domingo.
+
+interior.webp: sillones clásicos, espejos, madera y luz de tarde en una barbería de barrio.
+clasico.webp: retrato de perfil para mostrar un corte clásico con raya lateral.
+degradado.webp: detalle del trabajo de máquina en un degradado.
+barba.webp: primer plano de una barba corta, recortada y delineada.
+afeitado.webp: cliente reclinado con una toalla tibia antes del afeitado.
+combo.webp: retrato que muestra un degradado y una barba perfilada.
+contornos.webp: detalle del retoque en la línea frontal del cabello.
+ubicacion.png: plano esquemático de Calle El Conde elaborado para esta maqueta.
