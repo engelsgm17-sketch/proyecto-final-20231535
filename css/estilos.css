@@ -1,0 +1,254 @@
+:root {
+    --papel: #fffaf0;
+    --crema: #f4ecdb;
+    --tinta: #231c18;
+    --ladrillo: #9e3525;
+    --bs-body-font-family: Arial, sans-serif;
+    --bs-body-color: var(--tinta);
+    --bs-body-bg: var(--papel);
+    --bs-link-color: var(--ladrillo);
+    --bs-link-hover-color: var(--tinta);
+    --bs-link-color-rgb: 158, 53, 37;
+    --bs-link-hover-color-rgb: 35, 28, 24;
+    --bs-border-color: var(--tinta);
+}
+
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-padding-top: 6rem;
+}
+
+body {
+    margin: 0;
+    line-height: 1.6;
+}
+
+h1, h2, h3, .marca {
+    font-family: Georgia, serif;
+}
+
+h1, h2, h3 {
+    line-height: 1.08;
+    text-wrap: balance;
+}
+
+h1 {
+    font-size: clamp(3rem, 6vw, 6rem);
+    letter-spacing: -0.055em;
+}
+
+h2 {
+    font-size: clamp(2rem, 4vw, 3.2rem);
+    letter-spacing: -0.035em;
+}
+
+h3 {
+    font-size: 1.55rem;
+}
+
+a {
+    text-underline-offset: 0.2em;
+}
+
+a:focus-visible, button:focus-visible {
+    outline: 2px dashed currentColor;
+    outline-offset: 4px;
+}
+
+.salto:focus {
+    z-index: 20;
+    background-color: var(--papel);
+    color: var(--tinta);
+    padding: 0.75rem 1rem;
+}
+
+.cabecera {
+    /* Mantiene el menú a la vista sin sacarlo del flujo de la página. */
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background-color: var(--papel);
+    border-bottom: 1px solid var(--tinta);
+}
+
+.marca {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.65rem;
+    color: var(--tinta);
+    font-weight: 700;
+    font-size: 1.25rem;
+    line-height: 1.1;
+    text-decoration: none;
+}
+
+.marca-sello {
+    display: grid;
+    place-items: center;
+    width: 2.45rem;
+    height: 2.45rem;
+    background-color: var(--ladrillo);
+    color: var(--papel);
+    border-radius: 50%;
+}
+
+.navegacion .nav-link {
+    padding: 0.55rem 0.75rem;
+    color: var(--tinta);
+    font-weight: 700;
+    text-underline-offset: 0.35em;
+}
+
+.navegacion .nav-link:hover,
+.navegacion .nav-link[aria-current="page"] {
+    color: var(--ladrillo);
+    text-decoration: underline;
+}
+
+.navbar-toggler {
+    padding: 0.55rem 0.7rem;
+    border: 1px solid var(--tinta);
+    color: var(--tinta);
+    font-size: 0.9rem;
+}
+
+.navbar-toggler:focus {
+    box-shadow: none;
+}
+
+.portada, .franja, .bloque-secundario {
+    background-color: var(--crema);
+}
+
+.portada-texto {
+    padding-block: clamp(1.5rem, 5vw, 4.5rem);
+}
+
+.portada-imagen {
+    width: 100%;
+    height: 100%;
+    min-height: 18rem;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border: 1px solid var(--tinta);
+}
+
+.etiqueta {
+    color: var(--ladrillo);
+    font-size: 0.875rem;
+    font-weight: 700;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+}
+
+.intro {
+    max-width: 57ch;
+    font-size: clamp(1rem, 2vw, 1.2rem);
+}
+
+.boton {
+    display: inline-block;
+    padding: 0.7rem 1rem;
+    border: 1px solid var(--ladrillo);
+    background-color: var(--ladrillo);
+    color: var(--papel);
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.boton:hover {
+    border-color: var(--tinta);
+    background-color: var(--tinta);
+    color: var(--papel);
+}
+
+.enlace {
+    font-weight: 700;
+}
+
+.tarjeta {
+    height: 100%;
+    border: 1px solid var(--tinta);
+    border-radius: 0;
+    background-color: var(--papel);
+    color: var(--tinta);
+    overflow: hidden;
+}
+
+.tarjeta img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+    border-bottom: 1px solid var(--tinta);
+}
+
+.tarjeta .card-body {
+    padding: 1.25rem;
+}
+
+.precio {
+    color: var(--ladrillo);
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.ficha {
+    padding: clamp(1rem, 3vw, 2rem);
+    border: 1px solid var(--tinta);
+}
+
+.ficha h2 {
+    font-size: clamp(1.65rem, 3vw, 2.25rem);
+}
+
+.tabla-servicios {
+    --bs-table-bg: var(--papel);
+    --bs-table-color: var(--tinta);
+    --bs-table-border-color: var(--tinta);
+}
+
+.tabla-servicios thead th {
+    background-color: var(--tinta);
+    color: var(--papel);
+}
+
+/* Las filas alternas ayudan a seguir los precios de un vistazo. */
+.tabla-servicios tbody tr:nth-child(even) > * {
+    background-color: var(--crema);
+}
+
+.horarios li + li {
+    border-top: 1px solid var(--tinta);
+    margin-top: 0.4rem;
+    padding-top: 0.4rem;
+}
+
+#contacto a {
+    overflow-wrap: anywhere;
+}
+
+#ubicacion img {
+    width: 100%;
+    height: auto;
+    border: 1px solid var(--tinta);
+}
+
+.pie {
+    padding-block: 1.8rem;
+    background-color: var(--tinta);
+    color: var(--papel);
+}
+
+.pie a {
+    color: var(--papel);
+}
+
+@media (max-width: 767.98px) {
+    .portada-imagen {
+        min-height: 0;
+    }
+}
